@@ -1,0 +1,288 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	font-family: "Open Sans", sans-serif;
+	color: #333;
+	background-color: #f5f5f5;
+	margin: 0 auto;
+}
+
+
+.sidebar {
+	width: 25%;
+	background-color: #333;
+	padding: 20px;
+	color: #fff;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.logo a {
+	padding-left: 40px;
+}
+
+.logo {
+	padding: 20px;
+	position: fixed; /* Фиксируем элемент */
+	top: 0; /* Располагаем логотип на расстоянии 20 пикселей от верхней части окна */
+	z-index: 1000;
+	background: #333333;
+	width: 25%;
+
+}
+
+.container {
+	padding-top: 100px;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	width: 100%;
+	margin-top: 100px; /* Отступ для компенсации высоты фиксированного логотипа */
+	padding: 0 20px;
+}
+
+.container a {
+	display: flex;
+	align-items: center;
+	color: #B7B7B7;
+	text-decoration: none;
+	font-size: 18px;
+	font-weight: 500;
+	padding-left: 10px;
+	width: 100%;
+	height: 70px;
+	transition: background-color 0.3s, color 0.3s;
+}
+
+.container a:hover {
+	background-color: rgba(255, 255, 255, 0.1); /* Светлее фон при наведении */
+	color: white; /* Цвет текста на белый при наведении */
+}
+
+.items {
+	width: 100%
+}
+
+.items hr {
+	margin: 10px 0;
+	border: none;
+	height: 2px;
+	background-color: #B7B7B7;
+	width: 100%;
+}
+
+.main-content {
+	flex: 1;
+	background-color: #f5f5f5;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding-right: 20px;
+}
+
+.header-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background-color: #fff;
+	padding: 0 20px;
+	height: 60px;
+	border-bottom: 1px solid #ddd;
+}
+
+.header-bar input[type="text"] {
+	flex: 1;
+	padding: 8px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	margin-right: 10px;
+}
+
+.header-bar .search-button {
+	padding: 8px 16px;
+	background-color: #ff7f50;
+	color: #fff;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	margin-right: 10px;
+}
+
+.header-bar .add-film {
+	padding: 8px 16px;
+	background-color: #12C584;
+	color: #fff;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+
+.english-title {
+	font-size: 14px;       /* Меньший размер шрифта */
+	color: #999999;           /* Светло-серый цвет */
+	margin-top: -5px;      /* Небольшой отступ сверху */
+	margin-bottom: 10px;   /* Отступ снизу для расстояния до основного текста */
+	font-weight: normal;   /* Обычный вес шрифта */
+}
+
+.info-line {
+	display: flex;
+	justify-content: space-between; /* Распредление элементов по ширине */
+	align-items: flex-end;          /* Выравнивание по нижнему краю */
+	margin-top: auto;
+}
+
+
+
+.movie-info {
+	display: flex;
+	align-items: flex-start;
+	padding: 0 20px; /* Отступы слева и справа */
+	padding-top: 10px;
+}
+
+.movie-info h2 {
+	font-size: 22px;
+	margin-bottom: 8px;
+}
+.movie-details {
+	padding: 20px;
+	background-color: #fff;
+	border-radius: 20px;
+	max-width: 1200px;
+	width: 99%;
+	margin: 20px;
+	box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+	border-left-width: 20px;
+	margin-left: 20px;
+}
+
+.movie-details h1 {
+	font-size: 48px;
+	color: #333;
+	margin-bottom: 8px;
+}
+
+.movie-details h2 {
+	font-size: 24px;
+	color: #999999;
+	font-family: 'Open Sans', sans-serif;
+	margin-bottom: 20px;
+}
+
+.movie-details h2 img {
+	width: 24px;      /* Уменьшите ширину до нужного размера */
+	height: auto;     /* Сохраняет пропорции изображения */
+	vertical-align: middle; /* Выравнивает изображение по центру текста */
+	margin-left: 5px; /* Добавляет отступ слева для разрыва с текстом */
+}
+
+
+.info {
+	flex: 1;
+	padding-right: 20px; /* Отступ от правого края контейнера */
+}
+
+
+.rating {
+	display: flex;
+	align-items: center;
+	margin-bottom: 20px;
+	padding-left: 20px;
+}
+
+.stars {
+	display: flex;
+	gap: 4px; /* Расстояние между квадратами */
+}
+
+.stars div {
+	width: 10px;       /* Размер квадрата */
+	height: 10px;
+}
+
+.filled {
+	background-color: #ffa500; /* Оранжевый цвет для заполненного квадрата */
+}
+
+.empty {
+	background-color: #ddd; /* Серый цвет для пустого квадрата */
+}
+
+
+.score {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+	width: 40px;           /* Задаёт ширину круга */
+	height: 40px;          /* Задаёт высоту круга, равную ширине */
+	border-radius: 50%;    /* Делает элемент кругом */
+	background-color: #ffa500; /* Цвет фона */
+	color: white;          /* Цвет текста */
+	font-size: 16px;       /* Размер шрифта */
+	font-weight: bold;     /* Жирность текста */
+	margin-left: 10px;
+}
+
+.info p {
+	margin: 5px 0;
+	color: #333333;
+	line-height: 1.6;
+	font-size: 16px;
+	padding-left: 20px;
+}
+
+.info p strong {
+	font-size: 18px;
+	color: #333333;
+}
+
+.info-row {
+	display: grid;
+	grid-template-columns: 150px 1fr; /* Ширина первой колонки фиксированная, второй — адаптивная */
+	margin-bottom: 8px; /* Отступ между строками */
+	padding-left: 10px;
+}
+
+.label {
+	color: #666666;
+	padding-left: 10px;
+}
+
+.value {
+	padding-left: 90px; /* Отступ для отделения от .label */
+	color: #333;
+	line-height: 1.5; /* Удобочитаемость */
+}
+
+a{
+	text-decoration: none;
+	color: #fff;
+}
+
+.age
+{
+	justify-content: center;
+	align-items: center;
+	height: 32px; /* Высота */
+	width: 39px; /* Ширина */
+	color: #CCCCCC;
+	border: 2px solid #CCCCCC; /* Черная рамка */
+	border-radius: 8px; /* Закругленные углы */
+	background-color: #fff; /* Фоновый цвет элемента */
+	font-size: 16px; /* Размер шрифта */
+	font-weight: bold; /* Жирный текст */
+}
+
+.movie-info img{
+	height: 730px;
+	weight: 468px;
+}
+
